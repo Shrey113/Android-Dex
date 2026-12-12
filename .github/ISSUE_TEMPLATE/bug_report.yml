@@ -25,3 +25,11 @@ body:
         <!-- Attach or paste full android_dex_log content here -->
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: |
+        ### How to Get the Log File (`android_dex_log`)
+        You can export or share the log using any of these paths in the app:
+        - **Settings:** `Settings → About System & Updates → Maintenance & Reset → Logs & Diagnostics`
+        - **Help:** `Help → Report a Bug → Session Logs & Diagnostics → Export / Share Log`
+        - **Taskbar:** `Taskbar → Bug Report → Share / Export Log`
