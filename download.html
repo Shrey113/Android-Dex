@@ -120,10 +120,10 @@
                                     <span>Windows</span>
                                     <span class="badge-tag-mini" id="badge-current-windows" style="display:none;">Current System</span>
                                 </div>
-                                <span class="os-menu-meta">64-bit · 68 MB · Portable</span>
+                                <span class="os-menu-meta">64-bit · 221 MB · Portable</span>
                             </div>
                         </div>
-                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows.zip"
+                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows_x64.zip"
                             class="os-dl-btn-mini" onclick="event.stopPropagation();">
                             <i data-lucide="download" style="width:11px;height:11px;"></i>
                             <span>.zip</span>
@@ -141,13 +141,13 @@
                                     <span>macOS</span>
                                     <span class="badge-tag-mini" id="badge-current-macos" style="display:none;">Current System</span>
                                 </div>
-                                <span class="os-menu-meta">M1–M4 &amp; Intel · 74 MB</span>
+                                <span class="os-menu-meta">Universal · 220 MB</span>
                             </div>
                         </div>
                         <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_macOS.zip"
                             class="os-dl-btn-mini" onclick="event.stopPropagation();">
                             <i data-lucide="download" style="width:11px;height:11px;"></i>
-                            <span>.dmg</span>
+                            <span>.zip</span>
                         </a>
                     </div>
 
@@ -162,13 +162,13 @@
                                     <span>Linux</span>
                                     <span class="badge-tag-mini" id="badge-current-linux" style="display:none;">Current System</span>
                                 </div>
-                                <span class="os-menu-meta">64-bit · 65 MB · Standalone</span>
+                                <span class="os-menu-meta">64-bit · 208 MB · AppImage</span>
                             </div>
                         </div>
-                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux.zip"
+                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux_x64.zip"
                             class="os-dl-btn-mini" onclick="event.stopPropagation();">
                             <i data-lucide="download" style="width:11px;height:11px;"></i>
-                            <span>.tar.gz</span>
+                            <span>.zip</span>
                         </a>
                     </div>
 
@@ -211,9 +211,9 @@
                         </div>
 
                         <div class="checksum-box" id="hash-win" style="margin-bottom:12px;">
-                            <span class="checksum-code">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</span>
+                            <span class="checksum-code">66a268da8482534e30306cc0d501ef5710c9b75c97622ff07a3d17d06b55e648</span>
                             <button type="button" class="copy-btn-mini"
-                                onclick="copyText('e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', this)">
+                                onclick="copyText('66a268da8482534e30306cc0d501ef5710c9b75c97622ff07a3d17d06b55e648', this)">
                                 <i data-lucide="copy" style="width:10px;height:10px;"></i>
                                 <span>Copy Hash</span>
                             </button>
@@ -267,9 +267,9 @@
                         </div>
 
                         <div class="checksum-box" id="hash-mac" style="margin-bottom:12px;">
-                            <span class="checksum-code">ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb</span>
+                            <span class="checksum-code">783ec2b14c257abfe4f8bd436f02b82210d086854bad562798afd2ac9a161d5a</span>
                             <button type="button" class="copy-btn-mini"
-                                onclick="copyText('ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb', this)">
+                                onclick="copyText('783ec2b14c257abfe4f8bd436f02b82210d086854bad562798afd2ac9a161d5a', this)">
                                 <i data-lucide="copy" style="width:10px;height:10px;"></i>
                                 <span>Copy Hash</span>
                             </button>
@@ -279,9 +279,9 @@
                             <div class="step-card-compact">
                                 <span class="step-badge">01</span>
                                 <div class="step-body-compact">
-                                    <div class="step-title-compact">Open DMG &amp; Move to Applications</div>
+                                    <div class="step-title-compact">Unzip &amp; Move to Applications</div>
                                     <p class="step-text-compact">
-                                        Open <code>Android_Dex_macOS.dmg</code> and drag <strong>Android Dex.app</strong> into <code>/Applications</code>.
+                                        Unzip <code>Android_Dex_macOS.zip</code>, then drag <strong>Android_Dex.app</strong> into <code>/Applications</code>.
                                     </p>
                                 </div>
                             </div>
@@ -294,9 +294,9 @@
                                         Run this command in Terminal to clear the unsigned quarantine flag:
                                     </p>
                                     <div class="code-box-mini">
-                                        <span class="code-text-mini">xattr -cr /Applications/Android\ Dex.app</span>
+                                        <span class="code-text-mini">xattr -cr /Applications/Android_Dex.app</span>
                                         <button type="button" class="copy-btn-mini"
-                                            onclick="copyText('xattr -cr /Applications/Android\\ Dex.app', this)">
+                                            onclick="copyText('xattr -cr /Applications/Android_Dex.app', this)">
                                             <i data-lucide="copy" style="width:10px;height:10px;"></i>
                                             <span>Copy</span>
                                         </button>
@@ -330,9 +330,9 @@
                         </div>
 
                         <div class="checksum-box" id="hash-linux" style="margin-bottom:12px;">
-                            <span class="checksum-code">ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad</span>
+                            <span class="checksum-code">cb07fed3b21ab8ae5f7f5813b31200e4d5a53579c44fde5b06da290259fff6cc</span>
                             <button type="button" class="copy-btn-mini"
-                                onclick="copyText('ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad', this)">
+                                onclick="copyText('cb07fed3b21ab8ae5f7f5813b31200e4d5a53579c44fde5b06da290259fff6cc', this)">
                                 <i data-lucide="copy" style="width:10px;height:10px;"></i>
                                 <span>Copy Hash</span>
                             </button>
@@ -342,11 +342,11 @@
                             <div class="step-card-compact">
                                 <span class="step-badge">01</span>
                                 <div class="step-body-compact">
-                                    <div class="step-title-compact">Extract &amp; Permission</div>
+                                    <div class="step-title-compact">Extract the Archive</div>
                                     <div class="code-box-mini">
-                                        <span class="code-text-mini">tar -xzf Android_Dex_Linux_x64.tar.gz &amp;&amp; chmod +x Android_Dex</span>
+                                        <span class="code-text-mini">unzip Android_Dex_Linux_x64.zip</span>
                                         <button type="button" class="copy-btn-mini"
-                                            onclick="copyText('tar -xzf Android_Dex_Linux_x64.tar.gz && chmod +x Android_Dex', this)">
+                                            onclick="copyText('unzip Android_Dex_Linux_x64.zip', this)">
                                             <i data-lucide="copy" style="width:10px;height:10px;"></i>
                                             <span>Copy</span>
                                         </button>
@@ -365,9 +365,9 @@
                                     </div>
 
                                     <div class="code-box-mini" id="box-deb">
-                                        <span class="code-text-mini">sudo apt install adb libavcodec58 libpulse0 -y</span>
+                                        <span class="code-text-mini">sudo apt install adb ffmpeg libpulse0 -y</span>
                                         <button type="button" class="copy-btn-mini"
-                                            onclick="copyText('sudo apt install adb libavcodec58 libpulse0 -y', this)">
+                                            onclick="copyText('sudo apt install adb ffmpeg libpulse0 -y', this)">
                                             <i data-lucide="copy" style="width:10px;height:10px;"></i>
                                             <span>Copy</span>
                                         </button>
@@ -398,9 +398,9 @@
                                 <div class="step-body-compact">
                                     <div class="step-title-compact">Run DEX</div>
                                     <div class="code-box-mini">
-                                        <span class="code-text-mini">./Android_Dex</span>
+                                        <span class="code-text-mini">cd Android_Dex_Linux_x64 &amp;&amp; bash run_android_dex.sh</span>
                                         <button type="button" class="copy-btn-mini"
-                                            onclick="copyText('./Android_Dex', this)">
+                                            onclick="copyText('cd Android_Dex_Linux_x64 && bash run_android_dex.sh', this)">
                                             <i data-lucide="copy" style="width:10px;height:10px;"></i>
                                             <span>Copy</span>
                                         </button>
@@ -567,7 +567,7 @@
                         <i data-lucide="chevron-down" class="faq-icon-chevron" style="width:16px;height:16px;"></i>
                     </div>
                     <div class="faq-answer" style="padding:0 18px 16px;font-size:0.84rem;">
-                        macOS Gatekeeper attaches a quarantine flag to unsigned binaries. Run <code>xattr -cr /Applications/Android\ Dex.app</code> in Terminal to remove the attribute instantly.
+                        macOS Gatekeeper attaches a quarantine flag to unsigned binaries. Run <code>xattr -cr /Applications/Android_Dex.app</code> in Terminal to remove the attribute instantly.
                     </div>
                 </div>
 
