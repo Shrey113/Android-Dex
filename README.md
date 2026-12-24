@@ -19,7 +19,7 @@ Android DEX is a free, closed-source desktop application for **Windows, Linux, a
 <a href="https://www.buymeacoffee.com/Shrey113" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=ekfyHOxBlm0"><img src="Data/intro_video.jpg" width="800" alt="Watch the AndroidDex intro video on YouTube"></a>
+  <a href="https://www.youtube.com/watch?v=ekfyHOxBlm0"><img src="Data/intro_video.jpg" width="480" alt="Watch the AndroidDex intro video on YouTube"></a>
   <br>
   <sub>Click the picture to watch the intro video (46 seconds)</sub>
 </p>
