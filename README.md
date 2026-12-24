@@ -36,7 +36,7 @@ Android DEX is a free, closed-source desktop application for **Windows, Linux, a
 | macOS | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_macOS.zip) |
 | Android phone app | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_installer.apk) |
 
-**Not sure which file you need?** [See it in 3D: choose your screen and get the right file](https://shrey113.github.io/Android-Dex/pages/android-dex-setup.html)
+**Not sure which setup you need?** [See it in 3D: choose Phone → Computer, TV or Tablet and get the right setup](https://shrey113.github.io/Android-Dex/pages/android-dex-setup.html)
 
 ---
 
