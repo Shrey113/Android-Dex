@@ -35,7 +35,7 @@ Android DEX is designed from the ground up to respect user privacy and guarantee
 ## ⚠️ Official Releases & Download Safety
 
 To protect your system against malware and tampering:
-* Only download releases from the official GitHub repository: <https://github.com/Shrey113/Android-Dex/releases>.
+* Only download releases from the official GitHub repository (<https://github.com/Shrey113/Android-Dex/releases>) or from the [Microsoft Store](https://apps.microsoft.com/detail/9PMDXJ9L6T2Z).
 * Android DEX is **never** officially distributed through third-party download portals, mirrors, or wrapped installers.
 
 ---

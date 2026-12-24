@@ -1,5 +1,5 @@
 > [!WARNING]
-> **Official Distribution Only:** This GitHub repository (<https://github.com/Shrey113/Android-Dex>) is the **only official and authorized source** for Android DEX.
+> **Official Distribution Only:** This GitHub repository (<https://github.com/Shrey113/Android-Dex>) and the [Microsoft Store](https://apps.microsoft.com/detail/9PMDXJ9L6T2Z) are the **only official and authorized sources** for Android DEX.
 
 # Android DEX
 
@@ -30,10 +30,13 @@ Android DEX is a free, closed-source desktop application for **Windows, Linux, a
 
 | Platform | Download |
 | :--- | :--- |
-| Windows | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows.zip) |
+| Windows (easiest) | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9PMDXJ9L6T2Z) |
+| Windows (ZIP) | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows.zip) |
 | Linux | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux_x64.zip) |
 | macOS | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_macOS.zip) |
 | Android phone app | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_installer.apk) |
+
+**Not sure which file you need?** [See it in 3D: choose your screen and get the right file](https://shrey113.github.io/Android-Dex/pages/android-dex-setup.html)
 
 ---
 
