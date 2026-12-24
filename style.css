@@ -1414,6 +1414,13 @@ code {
     box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
 }
 
+.dl-app-icon {
+    display: block;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 16px;
+}
+
 .dl-title-compact {
     font-size: clamp(1.8rem, 3.8vw, 2.5rem);
     font-weight: 700;
