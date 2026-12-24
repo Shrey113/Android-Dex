@@ -18,6 +18,12 @@ Android DEX is a free, closed-source desktop application for **Windows, Linux, a
 
 <a href="https://www.buymeacoffee.com/Shrey113" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
+<p align="center">
+  <a href="PASTE_YOUR_YOUTUBE_LINK_HERE"><img src="Data/intro_video.jpg" width="800" alt="Watch the AndroidDex intro video on YouTube"></a>
+  <br>
+  <sub>Click the picture to watch the intro video (46 seconds)</sub>
+</p>
+
 ---
 
 ### Download Android DEX
@@ -27,6 +33,34 @@ Android DEX is a free, closed-source desktop application for **Windows, Linux, a
 | Windows | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows.zip) |
 | Linux | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux_x64.zip) |
 | macOS | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_macOS.zip) |
+| Android phone app | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex.apk) |
+| Receiver for TV, tablet, or second phone | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_reciver.apk) |
+| Receiver for Windows PC | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_Receiver_windows_x64.zip) |
+
+---
+
+### Second Screen for Your Phone
+
+The AndroidDex phone app gives your Android phone a second screen on a TV, PC, tablet, or old phone over Wi-Fi. Your phone's own screen stays free. Control the second screen with your phone as a touchpad, or with a mouse and keyboard.
+
+**Works with**
+
+* Android TV and Google TV
+* Windows PC
+* Android tablets and other Android phones
+* macOS and Linux, with the Android DEX desktop application
+
+**What you need**
+
+* A phone with Android 8 or newer
+* The free [Shizuku](https://shizuku.rikka.app/download/) app running on that phone
+* Both devices on the same Wi-Fi
+
+**How to start**
+
+1. Open AndroidDex on your phone and start Shizuku.
+2. Open AndroidDex Receiver on the other screen. The phone app can install it on a TV or tablet for you.
+3. Tap that screen in the list on your phone.
 
 ---
 
@@ -128,7 +162,7 @@ See [SECURITY.md](SECURITY.md) for the full Security & Privacy Policy.
 
 ### License
 
-Android DEX is proprietary, closed-source software.
+Android DEX is proprietary, closed-source software. This includes the desktop application, the AndroidDex phone app, and AndroidDex Receiver.
 
 Users may use Android DEX for personal, educational, research, and testing purposes.
 
