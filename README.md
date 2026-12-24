@@ -65,22 +65,26 @@ The AndroidDex phone app gives your Android phone a second screen on your TV ove
 
 <div align="center">
 
-**Desktop Home Interface**
-![Home Screen](Data/home_screen.png)
+**Desktop Home Screen**
+![Android DEX home screen](Data/preview_home.jpg)
 
 <br>
 
-| ![App List](Data/App_list.png) | ![Multiple Apps](Data/multiple_apps_running.png) |
+| ![App list](Data/preview_app_list.jpg) | ![Three phone apps open in windows](Data/preview_app_windows.jpg) |
 |:---:|:---:|
-| **App Dashboard** | **Multi-App View** |
+| **App List** | **Phone Apps in Windows** |
 
-| ![Media Control](Data/media_control.png) | ![Controller 1](Data/controller_1.png) |
+| ![Settings window](Data/preview_settings.jpg) | ![Customize Dex page](Data/preview_customize.jpg) |
 |:---:|:---:|
-| **Media Center** | **Android Control** |
+| **Settings** | **Customize Dex** |
 
-| ![Controller 2](Data/controller_2.png) | ![Controller 3](Data/controller_3.png) |
+| ![Quick controls](Data/preview_quick_controls.jpg) | ![Audio volumes](Data/preview_audio_volumes.jpg) |
 |:---:|:---:|
-| **Audio Overlay** | **Media Preferences** |
+| **Quick Controls** | **Audio Volumes** |
+
+| ![Media output](Data/preview_media_output.jpg) | ![Media center](Data/preview_media_center.jpg) |
+|:---:|:---:|
+| **Media Output** | **Media Center** |
 
 </div>
 
