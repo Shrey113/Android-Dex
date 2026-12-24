@@ -139,7 +139,7 @@ Your privacy and security are foundational:
 
 * **100% Local Processing:** All screen mirroring, audio streaming, touch/keyboard input, and notification management occur strictly locally between your desktop and your Android device.
 * **Zero Data Collection:** Android DEX does **not** collect, track, monitor, or harvest any personal data, keystrokes, device IDs, screen content, or telemetry.
-* **No Cloud / Completely Offline:** Android DEX does not communicate with external servers or cloud endpoints. It functions entirely without an internet connection.
+* **No Cloud:** Android DEX has no server of its own and works without an internet connection. It only goes online to look for a new version on GitHub, to show the weather on the phone-style home screen, and for pages you open. See the [privacy policy](https://shrey113.github.io/Android-Dex/privacy.html).
 * **Direct Local Connection:** All device communication is handled directly through standard ADB over your local USB cable or local Wi-Fi network with zero third-party intermediaries.
 
 ---
