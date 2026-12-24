@@ -133,21 +133,6 @@ Android DEX is a closed-source application built on top of industry-standard ope
 
 ---
 
-### Official Documentation & Resources
-
-| Category | Resource |
-| :--- | :--- |
-| Architectural Design | [Read the Architecture Specs](doc/ARCHITECTURE.md) |
-| Boot & Handshake Flow | [View Boot & Initialization Flow](doc/BOOT_FLOW.md) |
-| Reconnection System | [View Reconnection & Auto-Healing Guide](doc/RECONNECTION.md) |
-| Real-Time Data Model | [Read the Data Model & Telemetry Specs](doc/DATA_MODEL.md) |
-| Error & Fallback Handling | [View Error Handling & Diagnostic Reference](doc/ERROR_HANDLING.md) |
-| System Modules | [View System Module Directory](doc/MODULES.md) |
-| Device Manager | [View Device Manager Reference](doc/DEVICE_MANAGER.md) |
-| Security & Privacy Policy | [View Security & Privacy Policy](SECURITY.md) |
-
----
-
 ### Security & Privacy
 
 Your privacy and security are foundational:
@@ -156,8 +141,6 @@ Your privacy and security are foundational:
 * **Zero Data Collection:** Android DEX does **not** collect, track, monitor, or harvest any personal data, keystrokes, device IDs, screen content, or telemetry.
 * **No Cloud / Completely Offline:** Android DEX does not communicate with external servers or cloud endpoints. It functions entirely without an internet connection.
 * **Direct Local Connection:** All device communication is handled directly through standard ADB over your local USB cable or local Wi-Fi network with zero third-party intermediaries.
-
-See [SECURITY.md](SECURITY.md) for the full Security & Privacy Policy.
 
 ---
 
@@ -179,7 +162,7 @@ For commercial licensing inquiries or written monetization permissions, please c
 
 Third-party open-source components, including scrcpy, remain subject to their respective licenses.
 
-See [LICENSE](LICENSE), [NOTICE](NOTICE), and [SECURITY.md](SECURITY.md) for complete details.
+See the LICENSE, NOTICE, and SECURITY files in this repository for complete details.
 
 ---
 
