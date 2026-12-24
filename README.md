@@ -19,7 +19,7 @@ Android DEX is a free, closed-source desktop application for **Windows, Linux, a
 <a href="https://www.buymeacoffee.com/Shrey113" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 <p align="center">
-  <a href="PASTE_YOUR_YOUTUBE_LINK_HERE"><img src="Data/intro_video.jpg" width="800" alt="Watch the AndroidDex intro video on YouTube"></a>
+  <a href="https://www.youtube.com/watch?v=ekfyHOxBlm0"><img src="Data/intro_video.jpg" width="800" alt="Watch the AndroidDex intro video on YouTube"></a>
   <br>
   <sub>Click the picture to watch the intro video (46 seconds)</sub>
 </p>
@@ -33,22 +33,19 @@ Android DEX is a free, closed-source desktop application for **Windows, Linux, a
 | Windows | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows.zip) |
 | Linux | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux_x64.zip) |
 | macOS | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_macOS.zip) |
-| Android phone app | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex.apk) |
-| Receiver for TV, tablet, or second phone | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_reciver.apk) |
-| Receiver for Windows PC | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_Receiver_windows_x64.zip) |
+| Android phone app | [Download](https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_installer.apk) |
 
 ---
 
 ### Second Screen for Your Phone
 
-The AndroidDex phone app gives your Android phone a second screen on a TV, PC, tablet, or old phone over Wi-Fi. Your phone's own screen stays free. Control the second screen with your phone as a touchpad, or with a mouse and keyboard.
+The AndroidDex phone app gives your Android phone a second screen on your TV over Wi-Fi. Your phone's own screen stays free, and your phone works as the touchpad.
 
 **Works with**
 
 * Android TV and Google TV
-* Windows PC
-* Android tablets and other Android phones
-* macOS and Linux, with the Android DEX desktop application
+* Windows, macOS, and Linux, with the Android DEX desktop application
+* Android tablets and other Android phones (coming in the next version)
 
 **What you need**
 
@@ -59,8 +56,8 @@ The AndroidDex phone app gives your Android phone a second screen on a TV, PC, t
 **How to start**
 
 1. Open AndroidDex on your phone and start Shizuku.
-2. Open AndroidDex Receiver on the other screen. The phone app can install it on a TV or tablet for you.
-3. Tap that screen in the list on your phone.
+2. On your TV, turn on USB debugging in Developer options. You only need to do this once.
+3. Pick your TV in AndroidDex. The app installs AndroidDex Receiver on the TV for you.
 
 ---
 
