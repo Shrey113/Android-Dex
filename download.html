@@ -19,6 +19,8 @@
 
     <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="site/theme.js"></script>
+    <link rel="stylesheet" href="site/theme.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -43,6 +45,7 @@
             </ul>
 
             <div class="nav-actions">
+                <button class="theme-switch" type="button" aria-label="Light or dark mode"></button>
                 <a href="https://github.com/Shrey113/Android-Dex" target="_blank"
                     class="btn btn-outline btn-sm nav-gh-btn">
                     <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24"
@@ -509,28 +512,28 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td style="padding:10px 14px;"><strong style="color:#fff;">Windows</strong></td>
+                            <td style="padding:10px 14px;"><strong style="color:var(--text);">Windows</strong></td>
                             <td style="padding:10px 14px;">Windows 10 / 11</td>
                             <td style="padding:10px 14px;">64-bit x86_64</td>
                             <td style="padding:10px 14px;">Direct3D 11, NVDEC</td>
                             <td style="padding:10px 14px;">2 GB / 150 MB</td>
                         </tr>
                         <tr>
-                            <td style="padding:10px 14px;"><strong style="color:#fff;">macOS</strong></td>
+                            <td style="padding:10px 14px;"><strong style="color:var(--text);">macOS</strong></td>
                             <td style="padding:10px 14px;">macOS 12+</td>
                             <td style="padding:10px 14px;">Universal (M1–M4 &amp; Intel)</td>
                             <td style="padding:10px 14px;">Metal 2 / VideoToolbox</td>
                             <td style="padding:10px 14px;">2 GB / 180 MB</td>
                         </tr>
                         <tr>
-                            <td style="padding:10px 14px;"><strong style="color:#fff;">Linux</strong></td>
+                            <td style="padding:10px 14px;"><strong style="color:var(--text);">Linux</strong></td>
                             <td style="padding:10px 14px;">Ubuntu 20.04+, Arch</td>
                             <td style="padding:10px 14px;">64-bit (GLIBC 2.31+)</td>
                             <td style="padding:10px 14px;">VA-API, PipeWire/Pulse</td>
                             <td style="padding:10px 14px;">2 GB / 140 MB</td>
                         </tr>
                         <tr>
-                            <td style="padding:10px 14px;"><strong style="color:#fff;">Android</strong></td>
+                            <td style="padding:10px 14px;"><strong style="color:var(--text);">Android</strong></td>
                             <td style="padding:10px 14px;">Android 9.0 to 15+</td>
                             <td style="padding:10px 14px;">ARMv7, ARM64, x86</td>
                             <td style="padding:10px 14px;">MediaCodec Encoder</td>

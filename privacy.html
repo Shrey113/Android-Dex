@@ -9,13 +9,15 @@
     <link rel="icon" type="image/png" href="Data/app_icon.png">
     <link rel="apple-touch-icon" href="Data/app_png.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="site/theme.js"></script>
+    <link rel="stylesheet" href="site/theme.css">
     <link rel="stylesheet" href="style.css">
     <style>
         .policy { max-width: 720px; margin: 0 auto; padding: 120px 24px 80px; }
         .policy h1 { font-size: 36px; line-height: 1.2; font-weight: 600; margin-bottom: 8px; }
         .policy .date { color: var(--text-soft); font-size: 14px; margin-bottom: 40px; }
         .policy h2 { font-size: 20px; font-weight: 600; margin: 40px 0 12px; }
-        .policy p, .policy li { color: #c3c7cf; font-size: 16px; }
+        .policy p, .policy li { color: var(--body); font-size: 16px; }
         .policy p { margin-bottom: 12px; }
         .policy ul { padding-left: 20px; margin-bottom: 12px; }
         .policy li { margin-bottom: 8px; }
@@ -31,6 +33,7 @@
                 <img src="Data/app_icon.png" alt="Android DEX" class="nav-brand-img">
                 <span class="nav-brand-name">Android DEX</span>
             </a>
+            <button class="theme-switch" type="button" aria-label="Light or dark mode"></button>
         </div>
     </nav>
 
