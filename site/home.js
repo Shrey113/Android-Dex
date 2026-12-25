@@ -42,7 +42,7 @@ const holder = $('#scene'), canvas = renderer.domElement; holder.append(canvas);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
 const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(28, 1, 0.1, 60);
 const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(new THREE.RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.55;
-scene.add(new THREE.HemisphereLight('#fff4ec', '#e8501c', 0.9));
+const sky = new THREE.HemisphereLight('#fff4ec', '#e8501c', 0.9); scene.add(sky);
 const sun = new THREE.DirectionalLight('#fff1e2', 2.5); sun.position.set(-3.5, 6.5, 5); sun.target.position.set(0.6, 0.6, 0); sun.castShadow = true;
 sun.shadow.mapSize.set(narrow.matches ? 1024 : 2048, narrow.matches ? 1024 : 2048); Object.assign(sun.shadow.camera, { left: -4.5, right: 4.5, top: 4, bottom: -4, near: 1, far: 18 }); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02; sun.shadow.radius = 5; scene.add(sun, sun.target);
 
@@ -97,15 +97,16 @@ const load = Object.entries(DEX_PICTURES).map(([k, src]) => { const i = new Imag
 
 /* ───────── the things on the stage */
 const world = new THREE.Group(); scene.add(world);
-const floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(30, 20), new THREE.ShadowMaterial({ color: '#7d1d00', opacity: 0.38 })); floorMesh.rotation.x = -PI / 2; floorMesh.receiveShadow = true; scene.add(floorMesh);
+const floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(30, 20), new THREE.ShadowMaterial()); floorMesh.rotation.x = -PI / 2; floorMesh.receiveShadow = true; scene.add(floorMesh);
 /* pose: x y z, rx ry rz, scale. Every thing glides to the pose of the current step. */
 const things = [];
 function thing(parts, first) { const g = new THREE.Group(); g.add(...parts); world.add(g); const t = { g, to: first, at: [...first] }; things.push(t); return t; }
 const plinth = thing([mesh(new THREE.RoundedBoxGeometry(3.9, 0.5, 1.2, 4, 0.05), std('#ec4a12', 0.65))], [1.35, 0.25, -0.35, 0, 0, 0, 1]);
 const live = sheet(1280, 720), home = sheet(1600, 900), screenMat = lit(home.t);
+const bezel = std('#17161a', 0.4, 0.4);
 const monitor = thing([
-  mesh(slab(3.3, 1.9, 0.07, 0.05, 0.015), std('#17161a', 0.35, 0.4)), flat(face(3.22, 1.811, 0.03), screenMat, 0.0362),
-  mesh(new THREE.RoundedBoxGeometry(0.1, 0.1, 0.34, 3, 0.02), std('#17161a', 0.5, 0.3), -1.05, -0.97), mesh(new THREE.RoundedBoxGeometry(0.1, 0.1, 0.34, 3, 0.02), std('#17161a', 0.5, 0.3), 1.05, -0.97)
+  mesh(slab(3.3, 1.9, 0.07, 0.05, 0.015), bezel), flat(face(3.22, 1.811, 0.03), screenMat, 0.0362),
+  mesh(new THREE.RoundedBoxGeometry(0.1, 0.1, 0.34, 3, 0.02), bezel, -1.05, -0.97), mesh(new THREE.RoundedBoxGeometry(0.1, 0.1, 0.34, 3, 0.02), bezel, 1.05, -0.97)
 ], [1.35, 1.5, -0.35, 0, -0.1, 0, 1]);
 const PH = sheet(narrow.matches ? 540 : 720, narrow.matches ? 1170 : 1560), phoneMat = lit(PH.t), metal = std('#3a3a42', 0.3, 0.8), glass = std('#0c0c10', 0.15, 0.2);
 const lens = new THREE.MeshBasicMaterial({ color: '#4a443c' });
@@ -144,13 +145,21 @@ const PW = [['apps', 1.17, 1.38, 719, 848], ['translate', 0.62, 1.51, 348, 848],
 PW.forEach(([k, w, h, cw, ch], i) => { const s = sheet(cw, ch), p = pane(w, h, s, 0.022); p.pic = k; p.i = i; p.lean = 0; windows.push(p); });
 const controls = pane(1.12, 1.6, sheet(844, 1206), 0.04), card = pane(1.3, 0.62, sheet(1040, 496), 0.06), mixer = pane(1.4, 0.9, sheet(1120, 720), 0.06), chip = pane(0.62, 0.17, sheet(496, 136), 0.06);
 /* sound */
-const bars = [...Array(24)].map((_, i) => { const first = i < 12, m = mesh(new THREE.RoundedBoxGeometry(0.085, 1, 0.085, 3, 0.03), std(first ? '#ffffff' : '#260b02', 0.4), (first ? 0.42 : 1.8) + (i % 12) * 0.108, 0, 0.85); m.scale.y = 0.001; world.add(m); return m; });
+const barMat = std('#fff', 0.4), bars = [...Array(24)].map((_, i) => { const first = i < 12, m = mesh(new THREE.RoundedBoxGeometry(0.085, 1, 0.085, 3, 0.03), first ? green : barMat, (first ? 0.42 : 1.8) + (i % 12) * 0.108, 0, 0.85); m.scale.y = 0.001; world.add(m); return m; });
 /* keys: they stand on a wedge that leans to the viewer, so the letters can be read */
-const pad = new THREE.Group(); pad.position.set(0.95, 0.3, 1.2); pad.rotation.x = 0.72; pad.add(mesh(new THREE.RoundedBoxGeometry(2.0, 0.1, 0.98, 4, 0.045), std('#260b02', 0.5), 0.12, 0, -0.18)); pad.scale.setScalar(0); world.add(pad);
+const padMat = std('#fff', 0.5), pad = new THREE.Group(); pad.position.set(0.95, 0.3, 1.2); pad.rotation.x = 0.72; pad.add(mesh(new THREE.RoundedBoxGeometry(2.0, 0.1, 0.98, 4, 0.045), padMat, 0.12, 0, -0.18)); pad.scale.setScalar(0); world.add(pad);
 const keys = [['w', -0.2, -0.38], ['a', -0.6, 0.02], ['s', -0.2, 0.02], ['d', 0.2, 0.02], ['f', 0.84, 0.02]].map(([k, x, z]) => {
   const s = sheet(160, 160); s.g.fillStyle = '#fff'; s.g.fillRect(0, 0, 160, 160); const m = std('#fff', 0.4); m.map = s.t;
   const cap = mesh(new THREE.RoundedBoxGeometry(0.34, 0.2, 0.34, 4, 0.05), std('#fff', 0.4)), top = new THREE.Mesh(new THREE.PlaneGeometry(0.22, 0.22), m); top.rotation.x = -PI / 2; top.position.y = 0.1015; const g = new THREE.Group(); g.add(cap, top); g.position.set(x, 0.14, z); pad.add(g); return { k, g, s, down: 0 };
 });
+
+/* ───────── light and dark: the page's mode also changes the light on the stage */
+function theme() {
+  const dark = document.documentElement.dataset.theme !== 'light', f = floorMesh.material;
+  f.color.set(dark ? '#000000' : '#5e2a12'); f.opacity = dark ? 0.55 : 0.26; sky.intensity = dark ? 0.55 : 1; sky.groundColor.set(dark ? '#3a1c10' : '#f0b596'); sun.intensity = dark ? 2.1 : 2.6; scene.environmentIntensity = dark ? 0.5 : 0.6;
+  bezel.color.set(dark ? '#3d3b43' : '#1b1a1e'); metal.color.set(dark ? '#77767f' : '#44434b'); barMat.color.set(dark ? '#f8f1ee' : '#260b02'); padMat.color.set(dark ? '#54423a' : '#3a1a0e');
+}
+theme(); new MutationObserver(theme).observe(document.documentElement, { attributeFilter: ['data-theme'] });
 
 /* ───────── steps */
 const VIEW = { // what the camera looks at, how much must fit, turn and height
@@ -248,7 +257,7 @@ function drawCard(t) {
 }
 function drawMixer(t) {
   const { g } = mixer.s; g.fillStyle = '#1b1c21'; g.fillRect(0, 0, 1120, 720); txt(g, 'App audio', 64, 84, 48, '#fff', 600);
-  [['Music', 'music', '#ea3479', vol.music, '#fff'], ['Video', 'play', '#ef2f3c', vol.video, '#ff7a45']].forEach(([n, i, c, v, col], k) => { const y = 170 + k * 260; box(g, 64, y, 100, 100, 28, c); ico(g, i, 114, y + 50, 54, '#fff'); txt(g, n, 196, y + 50, 42, '#fff', 500); txt(g, `${Math.round(v * 100)}%`, 1056, y + 50, 40, '#b9bec6', 500, 'right'); box(g, 64, y + 130, 992, 72, 36, '#33353d'); box(g, 64, y + 130, 72 + 920 * v, 72, 36, col); });
+  [['Music', 'music', '#ea3479', vol.music, '#1ec48b'], ['Video', 'play', '#ef2f3c', vol.video, '#fff']].forEach(([n, i, c, v, col], k) => { const y = 170 + k * 260; box(g, 64, y, 100, 100, 28, c); ico(g, i, 114, y + 50, 54, '#fff'); txt(g, n, 196, y + 50, 42, '#fff', 500); txt(g, `${Math.round(v * 100)}%`, 1056, y + 50, 40, '#b9bec6', 500, 'right'); box(g, 64, y + 130, 992, 72, 36, '#33353d'); box(g, 64, y + 130, 72 + 920 * v, 72, 36, col); });
   mixer.s.t.needsUpdate = true;
 }
 
@@ -269,7 +278,7 @@ canvas.addEventListener('pointerdown', e => {
 });
 addEventListener('pointermove', e => {
   mouse.x = e.clientX / innerWidth * 2 - 1; mouse.y = e.clientY / innerHeight * 2 - 1;
-  if (step === 'tv' && e.pointerType === 'mouse' && e.clientX > innerWidth * 0.4) { const r = canvas.getBoundingClientRect(); tv.x = clamp((e.clientX - r.left) / r.width * 1.8 - 0.8); tv.y = clamp((e.clientY - r.top) / r.height * 1.2 - 0.1); tv.at = now(); }
+  if (step === 'tv' && e.pointerType === 'mouse' && e.clientX > room.x - room.w / 2) { const r = canvas.getBoundingClientRect(); tv.x = clamp((e.clientX - r.left - room.x + room.w * 0.25) / (room.w * 0.72)); tv.y = clamp((e.clientY - r.top) / r.height * 1.2 - 0.1); tv.at = now(); }
   if (drag) { aim(e); const [x, y] = onPlane(drag.z), w = drag.w, nx = clamp(x + drag.dx, -1.4, 3.2), ny = clamp(y + drag.dy, 0.75, 2.4); w.lean += clamp((nx - (w.moved || w.at)[0]) * 3, -0.3, 0.3); w.moved = [nx, ny, drag.z, 0, 0, 0, 1]; }
   else if (e.target === canvas && e.pointerType === 'mouse') { aim(e); canvas.style.cursor = pick() ? (step === 'windows' ? 'grab' : 'pointer') : ''; }
 }, { passive: true });
@@ -282,15 +291,17 @@ addEventListener('keydown', e => { const k = e.key.toLowerCase(); if (step === '
 addEventListener('keyup', e => { const k = e.key.toLowerCase(); if (held[k]) { held[k] = false; game.at = now(); } }); addEventListener('blur', () => { for (const k in held) held[k] = false; });
 
 /* ───────── camera and frames */
-let W = 1, H = 1; const view = [...VIEW.hero];
-function size() { W = holder.clientWidth; H = holder.clientHeight; renderer.setPixelRatio(min(devicePixelRatio, narrow.matches ? 2 : 1.75)); renderer.setSize(W, H, false); canvas.style.width = canvas.style.height = '100%'; cam.aspect = W / H; onScroll(); }
+let W = 1, H = 1; const room = { w: 1, x: 0 }; const view = [...VIEW.hero];
+function size() { W = holder.clientWidth; H = holder.clientHeight; renderer.setPixelRatio(min(devicePixelRatio, narrow.matches ? 2 : 1.75)); renderer.setSize(W, H, false); canvas.style.width = canvas.style.height = '100%'; cam.aspect = W / H;
+  /* the part of the page that belongs to the scene, see --pad and --scene in home.css */
+  const pad = max(40, (W - 1400) / 2), small = narrow.matches; room.w = small ? W * 0.84 : (W - pad * 2) * 0.52; room.x = small ? W / 2 : W - pad - room.w / 2; onScroll(); }
 new ResizeObserver(size).observe(holder);
 function camera(k, t) {
   VIEW[step].forEach((v, i) => { view[i] = mix(view[i], v, k); });
-  const [x, y, z, w, h, yaw, pitch] = view, small = narrow.matches, tan = Math.tan(cam.fov * PI / 360), free = small ? 0.86 : 0.6, top = small ? 0.7 : 0.84;
+  const [x, y, z, w, h, yaw, pitch] = view, small = narrow.matches, tan = Math.tan(cam.fov * PI / 360), free = room.w / W, top = small ? 0.7 : 0.84;
   const d = max(w / free / (2 * tan * cam.aspect), h / top / (2 * tan)), a = yaw + (small || calm ? 0 : mouse.x * 0.05), b = pitch + (small || calm ? 0 : mouse.y * 0.025);
   cam.position.set(x + d * sin(a) * cos(b), y + d * sin(b), z + d * cos(a) * cos(b)); cam.lookAt(x, y, z);
-  cam.setViewOffset(W, H, small ? 0 : -W * 0.185, small ? -H * 0.03 : -H * 0.02, W, H); cam.updateProjectionMatrix();
+  cam.setViewOffset(W, H, W / 2 - room.x, small ? -H * 0.03 : -H * 0.02, W, H); cam.updateProjectionMatrix();
 }
 let last = now(), visible = true, ready = false, drawnHome = false, phoneKey = '', seen = '';
 new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(stage);
