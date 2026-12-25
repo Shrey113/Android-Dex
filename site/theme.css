@@ -1,0 +1,6 @@
+/* The light and dark switch, the same on every page */
+:root { color-scheme: dark; } :root[data-theme=light] { color-scheme: light; }
+.theme-switch { display: inline-grid; place-items: center; flex: none; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 10px; background: none; color: inherit; cursor: pointer; transition: background-color .15s; }
+.theme-switch:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.theme-switch svg { grid-area: 1 / 1; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: opacity .2s, transform .3s cubic-bezier(.2, .8, .2, 1); }
+[data-theme=dark] .theme-switch .moon, [data-theme=light] .theme-switch .sun { opacity: 0; transform: rotate(-40deg) scale(.7); }
