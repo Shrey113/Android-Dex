@@ -4,570 +4,288 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Android DEX — Your Phone, Reimagined as a Desktop</title>
-    <meta name="description"
-        content="Mirror Android apps in floating windows, stream audio, manage media, and control your phone from Windows, macOS, or Linux.">
-
-    <!-- Fonts -->
+    <title>Android DEX: use your phone as a desktop on your computer</title>
+    <meta name="description" content="Open your Android apps in windows on Windows, Mac or Linux. Hear your phone's sound, answer messages, play phone games with a keyboard, or use a TV as a second screen. Free, over USB or Wi-Fi.">
+    <link rel="canonical" href="https://shrey113.github.io/Android-Dex/">
+    <meta property="og:title" content="Android DEX: use your phone as a desktop on your computer">
+    <meta property="og:description" content="Your Android apps in windows on your computer, over USB or Wi-Fi. Free for Windows, Mac and Linux.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shrey113.github.io/Android-Dex/">
+    <meta property="og:image" content="https://shrey113.github.io/Android-Dex/Data/intro_video.jpg">
+    <meta name="theme-color" content="#f4561f">
     <link rel="icon" type="image/png" href="Data/app_icon.png">
     <link rel="apple-touch-icon" href="Data/app_png.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,700;1,400;1,700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-
-    <!-- Lucide Icons CDN -->
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="Data/hero.css">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/home.css">
 </head>
 
 <body>
+    <a class="skip" href="#features">Skip the 3D tour</a>
 
-    <!-- ═══════════════════════════════════════
-     NAVBAR
-═══════════════════════════════════════ -->
-    <nav class="nav" id="nav">
-        <div class="container nav-inner">
-            <a href="#" class="nav-brand">
-                <img src="Data/app_icon.png" alt="Android DEX" class="nav-brand-img">
-                <span class="nav-brand-name">Android DEX</span>
-            </a>
+    <header class="bar" id="bar">
+        <a class="brand" href="#overview"><img src="Data/app_icon.png" alt="" width="32" height="32"> Android DEX</a>
+        <nav aria-label="Main">
+            <a href="#features">Features</a>
+            <a href="#setup">Setup</a>
+            <a href="https://github.com/Shrey113/Android-Dex">GitHub</a>
+        </nav>
+        <a class="btn small" href="#download">Download</a>
+    </header>
 
-            <ul class="nav-links">
-                <li><a href="#overview">Overview</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#updates">Updates</a></li>
-                <li><a href="download.html">Download</a></li>
-                <li><a href="#setup">Setup</a></li>
-            </ul>
+    <main>
+        <div class="tour" id="overview">
+            <div class="stage" id="stage">
+                <div id="scene" role="img" aria-label="A 3D scene with an Android phone, a computer screen and a green robot. It acts out the function you are reading about."></div>
+            </div>
 
-            <div class="nav-actions">
-                <a href="https://github.com/Shrey113/Android-Dex" target="_blank"
-                    class="btn btn-outline btn-sm nav-gh-btn">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-                        fill="currentColor">
-                        <path
-                            d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
-                    </svg>
-                    <span class="nav-gh-text">GitHub</span>
-                </a>
-                <a href="download.html" class="btn btn-solid btn-sm nav-cta-btn">
-                    <i data-lucide="download" style="width:13px;height:13px;"></i>
-                    <span>Download</span>
-                </a>
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" type="button">
-                    <i data-lucide="menu" class="nav-toggle-icon-menu" style="width:16px;height:16px;"></i>
-                    <i data-lucide="x" class="nav-toggle-icon-close" style="width:16px;height:16px;display:none;"></i>
-                </button>
+            <div class="steps">
+                <section class="step hero" data-step="hero">
+                    <div class="panel">
+                        <h1>Your phone is also a desktop</h1>
+                        <p class="lead">Android DEX opens the apps of your Android phone in windows on your computer. Connect with a USB cable or Wi-Fi.</p>
+                        <div class="actions">
+                            <a class="btn" href="#download">Download free</a>
+                            <a class="btn quiet" href="https://www.youtube.com/watch?v=ekfyHOxBlm0">Watch the 46-second intro</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step" data-step="windows">
+                    <div class="panel">
+                        <h2>Every app gets its own window</h2>
+                        <p>Open several phone apps side by side. Move them, resize them, and use them with your mouse and keyboard.</p>
+                        <p class="try">Try it: drag the windows in the picture</p>
+                        <div class="chips"><button type="button" data-do="tidy">Put them back</button></div>
+                    </div>
+                </section>
+
+                <section class="step" data-step="messages">
+                    <div class="panel">
+                        <h2>Leave the phone where it is</h2>
+                        <p>Notifications, calls and copied text arrive on the screen in front of you, and you answer from there.</p>
+                        <div class="chips" data-group="note">
+                            <button type="button" data-do="message" aria-pressed="true">Get a message</button>
+                            <button type="button" data-do="call" aria-pressed="false">Get a call</button>
+                            <button type="button" data-do="copy" aria-pressed="false">Copy and paste</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step" data-step="sound">
+                    <div class="panel">
+                        <h2>One volume for each app</h2>
+                        <p>Hear the phone through your computer’s speakers. Turn a video down and keep the music up.</p>
+                        <div class="sliders">
+                            <label>Music <input type="range" id="vol-music" min="0" max="100" value="80"></label>
+                            <label>Video <input type="range" id="vol-video" min="0" max="100" value="30"></label>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step" data-step="controls">
+                    <div class="panel">
+                        <h2>Reach the phone’s own switches</h2>
+                        <p>The quick controls work from your computer. You can even turn the phone’s screen off and keep using its apps.</p>
+                        <div class="chips">
+                            <button type="button" data-do="torch" aria-pressed="false">Flashlight</button>
+                            <button type="button" data-do="rotate" aria-pressed="false">Rotate</button>
+                            <button type="button" data-do="dark" aria-pressed="false">Phone screen off</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step" data-step="game">
+                    <div class="panel">
+                        <h2>Phone games, with real keys</h2>
+                        <p>Put a key on any spot of the screen. The game runs on your phone, and each key press becomes a touch.</p>
+                        <p class="try keys-only">Try it: drive with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> and dash with <kbd>F</kbd></p>
+                        <p class="try touch-only">Try it: press the keys in the picture</p>
+                    </div>
+                </section>
+
+                <section class="step" data-step="tv">
+                    <div class="panel">
+                        <h2>No computer? Use the TV</h2>
+                        <p>The AndroidDex phone app turns an Android TV or Google TV into a second screen over Wi-Fi. Your phone becomes the touchpad.</p>
+                        <div class="actions"><a class="btn quiet" href="pages/android-dex-setup.html">Find the right setup</a></div>
+                    </div>
+                </section>
             </div>
         </div>
 
-        <!-- Mobile Drawer Navigation -->
-        <div class="nav-mobile-drawer" id="navMobileDrawer">
-            <ul class="nav-mobile-links">
-                <li><a href="#overview" class="nav-mobile-link"><i data-lucide="compass"
-                            style="width:15px;height:15px;"></i> Overview</a></li>
-                <li><a href="#features" class="nav-mobile-link"><i data-lucide="layers"
-                            style="width:15px;height:15px;"></i> Features</a></li>
-                <li><a href="#updates" class="nav-mobile-link"><i data-lucide="history"
-                            style="width:15px;height:15px;"></i> Updates</a></li>
-                <li><a href="download.html" class="nav-mobile-link"><i data-lucide="download"
-                            style="width:15px;height:15px;"></i> Download</a></li>
-                <li><a href="#setup" class="nav-mobile-link"><i data-lucide="settings"
-                            style="width:15px;height:15px;"></i> Setup</a></li>
-            </ul>
+        <div class="paper">
+            <section class="wide" id="features">
+                <h2>Everything it can do</h2>
+                <p class="intro">The pictures are from the real app.</p>
+
+                <div class="group">
+                    <figure><img src="Data/preview_app_windows.jpg" alt="Three phone apps open in windows on the Android DEX desktop" width="1920" height="1080" loading="lazy"></figure>
+                    <div>
+                        <h3>Apps and windows</h3>
+                        <dl>
+                            <div><dt>Windows side by side</dt><dd>Each phone app opens in a window you can move, resize or make full screen.</dd></div>
+                            <div><dt>Whole phone screen</dt><dd>Show the phone exactly as it is, in one window.</dd></div>
+                            <div><dt>App list with search</dt><dd>All your phone’s apps in one place. Drag an app onto the desktop to keep it there.</dd></div>
+                            <div><dt>Screenshots and recordings</dt><dd>Take a picture of an app window, or record it.</dd></div>
+                            <div><dt>App cloning</dt><dd>Make a second copy of an app you installed. You confirm it on the phone first.</dd></div>
+                            <div><dt>Android users</dt><dd>Switch between the users of your phone and manage them.</dd></div>
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="group tall">
+                    <figure><img src="Data/preview_quick_controls.jpg" alt="Quick controls with Wi-Fi, Bluetooth, flashlight, screen and volume" width="670" height="650" loading="lazy"></figure>
+                    <div>
+                        <h3>Your phone, from the desk</h3>
+                        <dl>
+                            <div><dt>Notifications</dt><dd>See them on your computer and reply without picking up the phone.</dd></div>
+                            <div><dt>Calls and contacts</dt><dd>Make and answer calls, and look up or edit your contacts.</dd></div>
+                            <div><dt>Shared clipboard</dt><dd>Copy on one device, paste on the other.</dd></div>
+                            <div><dt>Files</dt><dd>Look through the files on your phone in a file manager.</dd></div>
+                            <div><dt>Phone camera</dt><dd>Open the phone’s camera on your computer.</dd></div>
+                            <div><dt>Quick controls</dt><dd>Wi-Fi, Bluetooth, mobile data, flashlight, rotation and more. Android limits some of them.</dd></div>
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="group tall">
+                    <figure><img src="Data/preview_audio_volumes.jpg" alt="Separate volume sliders for music, ringtone, notifications and alarm" width="670" height="650" loading="lazy"></figure>
+                    <div>
+                        <h3>Sound and media</h3>
+                        <dl>
+                            <div><dt>Phone sound on your computer</dt><dd>Choose where the sound plays: on the phone or on the desktop.</dd></div>
+                            <div><dt>Volume for each app</dt><dd>Every app that plays sound has its own slider.</dd></div>
+                            <div><dt>Media center</dt><dd>Play, pause and skip music and videos, with several players in one list.</dd></div>
+                            <div><dt>Phone volumes</dt><dd>Media, ringtone, notifications and alarm, each with its own level.</dd></div>
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <figure class="keys" aria-hidden="true">
+                        <span><kbd>W</kbd></span><span><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><span><kbd class="long">Space</kbd></span>
+                    </figure>
+                    <div>
+                        <h3>Games</h3>
+                        <dl>
+                            <div><dt>Keys on touch spots</dt><dd>Tap once or rapidly, with any key or mouse button.</dd></div>
+                            <div><dt>Movement</dt><dd>Steer an on-screen joystick with W A S D, in 8 directions.</dd></div>
+                            <div><dt>Mouse aiming</dt><dd>Lock the mouse to look around, and aim with the right button.</dd></div>
+                            <div><dt>Swipes and combos</dt><dd>Put a swipe, or a row of taps, on one key.</dd></div>
+                            <div><dt>A layout for each game</dt><dd>Your layout is saved and opens with the game.</dd></div>
+                            <div><dt>Auto clicker</dt><dd>Repeats taps on the spots you choose.</dd></div>
+                        </dl>
+                        <p class="fine">Some games do not allow mapped keys or automatic taps. Check the rules of your game.</p>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <figure><img src="Data/preview_customize.jpg" alt="The Customize Dex page with wallpaper, app grid, window and mouse settings" width="1410" height="793" loading="lazy"></figure>
+                    <div>
+                        <h3>A desktop you arrange</h3>
+                        <dl>
+                            <div><dt>Wallpapers</dt><dd>Use a ready-made one or your own picture.</dd></div>
+                            <div><dt>Widgets</dt><dd>Clocks, search, notes and media controls on the desktop.</dd></div>
+                            <div><dt>Icons and grid</dt><dd>Change the icon size, the corners, the labels and the spacing.</dd></div>
+                            <div><dt>Light, dark and glass</dt><dd>Pick a theme and set how much the panels blur.</dd></div>
+                            <div><dt>Mouse and touchpad</dt><dd>Set the scroll direction, speed and sensitivity.</dd></div>
+                            <div><dt>16 languages</dt><dd>Including English, Hindi, Gujarati, Spanish, Arabic and Japanese.</dd></div>
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <figure><img src="Data/preview_home.jpg" alt="The Android DEX desktop with search, clock and app icons" width="1920" height="1080" loading="lazy"></figure>
+                    <div>
+                        <h3>Connection</h3>
+                        <dl>
+                            <div><dt>USB or Wi-Fi</dt><dd>Start with a cable. After the first time you can also connect without one.</dd></div>
+                            <div><dt>Several phones</dt><dd>Connect more than one phone and switch between them.</dd></div>
+                            <div><dt>Reconnects</dt><dd>If the connection drops, the app tries to bring it back.</dd></div>
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="shortcuts">
+                    <h3>Keyboard shortcuts</h3>
+                    <ul>
+                        <li><span><kbd>Ctrl</kbd> <kbd>G</kbd></span> Game controls for this app</li>
+                        <li><span><kbd>Ctrl</kbd> <kbd>F</kbd></span> Full screen</li>
+                        <li><span><kbd>Esc</kbd></span> Leave full screen</li>
+                        <li><span><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>↑</kbd> <kbd>↓</kbd></span> Show or hide Android DEX</li>
+                        <li><span><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>←</kbd> <kbd>→</kbd></span> Switch to another phone</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="wide" id="setup">
+                <h2>Ready in three steps</h2>
+                <p class="intro">You need a phone with Android 8 or newer and a USB cable.</p>
+                <ol class="how">
+                    <li><h3>Unlock the developer options</h3><p>On your phone, open Settings, then About phone. Tap <b>Build number</b> seven times.</p></li>
+                    <li><h3>Turn on USB debugging</h3><p>Open Developer options and switch on <b>USB debugging</b>. It lets your computer talk to the phone.</p></li>
+                    <li><h3>Connect and open the app</h3><p>Plug in the phone, open Android DEX and allow the connection on the phone. The phone app is installed for you.</p></li>
+                </ol>
+                <p class="intro">Using a TV or tablet instead? <a href="pages/android-dex-setup.html">Choose your devices and get the exact steps</a>.</p>
+            </section>
+
+            <section class="wide" id="download">
+                <h2>Download</h2>
+                <p class="intro">Free, with no account and no ads.</p>
+                <div class="os">
+                    <div data-os="windows">
+                        <h3>Windows</h3><p>Windows 10 or 11</p>
+                        <a class="btn" href="https://apps.microsoft.com/detail/9PMDXJ9L6T2Z">Microsoft Store</a>
+                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows.zip">ZIP for most PCs</a>
+                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows_ARM64.zip">ZIP for ARM PCs</a>
+                    </div>
+                    <div data-os="mac">
+                        <h3>Mac</h3><p>macOS 12 or newer, Apple Silicon or Intel</p>
+                        <a class="btn" href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_macOS.zip">Download ZIP</a>
+                    </div>
+                    <div data-os="linux">
+                        <h3>Linux</h3><p>Intel, AMD or ARM</p>
+                        <a class="btn" href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux_x64.zip">Download for Intel or AMD</a>
+                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux_ARM64.zip">ZIP for ARM</a>
+                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux_Flatpak.zip">Flatpak</a>
+                    </div>
+                    <div data-os="android">
+                        <h3>Phone to TV</h3><p>Only needed when you use a TV or another screen without the desktop app</p>
+                        <a class="btn" href="https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_installer.apk">Phone app</a>
+                        <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/AndroidDex_reciver.apk">App for the TV or tablet</a>
+                    </div>
+                </div>
+                <p class="intro"><a href="download.html">Install guides and file checksums</a></p>
+            </section>
+
+            <section class="wide" id="privacy">
+                <h2>Your phone talks only to your devices</h2>
+                <div class="facts">
+                    <p><strong>A direct line</strong> The picture, sound, messages and files go over your cable or your own Wi-Fi, straight to your screen.</p>
+                    <p><strong>No server, no tracking</strong> There is no account and we do not receive your data.</p>
+                    <p><strong>When it goes online</strong> To look for a new version on GitHub, to show the weather on a TV, and for pages you open. The <a href="privacy.html">privacy policy</a> lists it all.</p>
+                </div>
+            </section>
+
+            <footer>
+                <p>Android DEX is made by <a href="https://github.com/shrey113">Shrey</a>, an independent developer. It is not made by, connected with or approved by Google or Samsung.</p>
+                <nav aria-label="More">
+                    <a href="download.html">All downloads</a>
+                    <a href="pages/android-dex-setup.html">Which setup do I need?</a>
+                    <a href="privacy.html">Privacy</a>
+                    <a href="https://github.com/Shrey113/Android-Dex/issues">Report a problem</a>
+                    <a href="https://github.com/Shrey113/Adb-Device-Manager-2">ADB Device Manager</a>
+                    <a href="https://www.buymeacoffee.com/Shrey113">Buy me a coffee</a>
+                </nav>
+            </footer>
         </div>
-    </nav>
+    </main>
 
-    <!-- Global Page Seamless Ambient Glow & Light Grid Pattern -->
-    <div class="page-bg-overlay">
-        <div class="bg-grid-lines"></div>
-        <div class="bg-ambient-glow"></div>
-    </div>
-
-    <!-- ═══════════════════════════════════════
-         HERO  (styles in Data/hero.css)
-    ═══════════════════════════════════════ -->
-    <section class="hero" id="overview">
-        <div class="container">
-
-            <h1 class="hero-h1 reveal">
-                Your Android Phone,
-                <em>Reimagined for Desktop</em>
-            </h1>
-
-            <!-- Hero Stage — Laptop (Behind) + Mobile Companion (In Front) -->
-            <div class="hero-stage reveal">
-
-                <!-- ── 1. Pro Laptop Workspace Frame (Behind) ── -->
-                <div class="laptop-wrap">
-                    <!-- Lid & Display -->
-                    <div class="laptop-lid">
-                        <div class="laptop-black-bezel">
-                            <div class="laptop-screen">
-                                <img src="Data/home_screen.png" alt="Android DEX Desktop Workspace">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Anodized Base & Hinge Notch -->
-                    <div class="laptop-base">
-                        <div class="laptop-notch"></div>
-                    </div>
-                </div>
-
-                <!-- ── 2. Mobile Companion Phone Frame (In Front) ── -->
-                <div class="phone-wrap hero-phone-front">
-                    <div class="phone-btn btn-vol-up"></div>
-                    <div class="phone-btn btn-vol-down"></div>
-
-                    <!-- Outer Metallic Rim -->
-                    <div class="phone-frame">
-                        <!-- Inner Black Screen Bezel -->
-                        <div class="phone-black-bezel">
-                            <!-- Display Screen Container -->
-                            <div class="phone-screen-container">
-                                <div class="phone-header">
-                                    <span class="phone-time">9:41</span>
-                                    <div class="phone-notch">
-                                        <span class="notch-speaker"></span>
-                                        <span class="notch-cam"></span>
-                                    </div>
-                                    <div class="phone-icons">
-                                        <i data-lucide="signal" style="width:10px;height:10px;"></i>
-                                        <i data-lucide="wifi" style="width:10px;height:10px;"></i>
-                                        <i data-lucide="battery" style="width:11px;height:11px;"></i>
-                                    </div>
-                                </div>
-                                <div class="phone-screen">
-                                    <img src="Data/Android_app_1.png" alt="Android DEX Companion Engine">
-                                </div>
-                                <div class="phone-home-bar"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Floating Glass Chips -->
-                <div class="hero-chip hero-chip-tl">
-                    <span class="hero-chip-icon">
-                        <i data-lucide="volume-2" style="width:13px;height:13px;"></i>
-                    </span>
-                    Low-Latency Audio
-                </div>
-
-                <div class="hero-chip hero-chip-bl">
-                    <span class="hero-chip-icon">
-                        <i data-lucide="mouse-pointer" style="width:13px;height:13px;"></i>
-                    </span>
-                    Keyboard &amp; Mouse
-                </div>
-
-                <div class="hero-chip hero-chip-tr">
-                    <span class="hero-chip-icon">
-                        <i data-lucide="wifi" style="width:13px;height:13px;"></i>
-                    </span>
-                    USB &amp; Wi-Fi Sync
-                </div>
-
-                <div class="hero-chip hero-chip-br">
-                    <span class="hero-chip-icon">
-                        <i data-lucide="layout-panel-left" style="width:13px;height:13px;"></i>
-                    </span>
-                    Multi-Window Engine
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-
-
-    <!-- ═══════════════════════════════════════
-     FEATURES — Bento Grid
-═══════════════════════════════════════ -->
-    <section class="section" id="features">
-        <div class="container">
-            <div class="section-head-center reveal">
-                <span class="section-label">Core Capabilities</span>
-                <h2 class="section-h2">Powerful Features,<br><em>Thoughtfully Designed</em></h2>
-                <p class="section-p">A 3-layer architecture built for fast sync, real-time telemetry, and desktop-grade
-                    ergonomics.</p>
-            </div>
-
-            <div class="bento reveal">
-
-                <!-- Large card with big metric -->
-                <div class="bento-card bc-1">
-                    <div class="bc-icon">
-                        <i data-lucide="layout-panel-left" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="bc-title">Multi-Window Mirroring</h3>
-                    <p class="bc-text">Run multiple Android apps simultaneously in individual, resizable floating
-                        windows on your desktop screen — just like native desktop apps.</p>
-                    <div style="margin-top:24px;">
-                        <img src="Data/multiple_apps_running.png" alt="Multi-Window"
-                            style="width:100%;border-radius:10px;border:1px solid var(--border);opacity:0.85;">
-                    </div>
-                </div>
-
-                <div class="bento-card bc-2">
-                    <div class="bc-icon">
-                        <i data-lucide="zap" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="bc-title">Ultra-Low Latency</h3>
-                    <p class="bc-text">ADB pipe communications bypass UI overhead — smooth interaction, instant input
-                        response.</p>
-                </div>
-
-                <div class="bento-card bc-3">
-                    <div style="margin-bottom:12px;">
-                        <div class="bc-big-num">0.8ms</div>
-                        <div class="bc-big-label">Average Input Lag</div>
-                    </div>
-                </div>
-
-                <div class="bento-card bc-4">
-                    <div class="bc-icon">
-                        <i data-lucide="volume-2" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="bc-title">Audio &amp; Media Stream</h3>
-                    <p class="bc-text">Route high-fidelity Android audio to desktop with full playback, volume, and
-                        track controls.</p>
-                </div>
-
-                <div class="bento-card bc-5">
-                    <div class="bc-icon">
-                        <i data-lucide="wifi" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="bc-title">USB &amp; Wireless</h3>
-                    <p class="bc-text">Smart IP auto-detection over local Wi-Fi or direct USB debugging.</p>
-                </div>
-
-                <div class="bento-card bc-6">
-                    <div class="bc-icon">
-                        <i data-lucide="refresh-cw" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="bc-title">Smart Reconnection</h3>
-                    <p class="bc-text">Built-in auto-healing protocol recovers dropped connections and restores sessions
-                        automatically — no manual restart required. The system watches, recovers, and continues.</p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <div class="hr"></div>
-
-    <!-- ═══════════════════════════════════════
-     UPDATES
-═══════════════════════════════════════ -->
-    <section class="section" id="updates">
-        <div class="container">
-            <div class="section-head-center reveal">
-                <span class="section-label">System Updates</span>
-                <h2 class="section-h2">Engineered for Performance,<br><em>Constantly Evolving</em></h2>
-                <p class="section-p">Explore the latest system enhancements and core DEX features built for high-speed
-                    multitasking.</p>
-            </div>
-
-            <div class="updates-showcase-container reveal">
-                <!-- Background Radar / Concentric Rings -->
-                <div class="radar-rings">
-                    <div class="ring ring-1"></div>
-                    <div class="ring ring-2"></div>
-                    <div class="ring ring-3"></div>
-                    <div class="ring ring-4"></div>
-                    <div class="ring ring-5"></div>
-                </div>
-
-                <div class="updates-layout">
-                    <!-- Left Column (3 Compact Nodes) -->
-                    <div class="updates-col updates-col-left">
-                        <div class="update-node">
-                            <div class="update-icon">
-                                <i data-lucide="cpu" style="width:16px;height:16px;"></i>
-                            </div>
-                            <span class="update-title">Intelligent Automation</span>
-                        </div>
-
-                        <div class="update-node">
-                            <div class="update-icon">
-                                <i data-lucide="gauge" style="width:16px;height:16px;"></i>
-                            </div>
-                            <span class="update-title">Adaptive Climate Control</span>
-                        </div>
-
-                        <div class="update-node">
-                            <div class="update-icon">
-                                <i data-lucide="clock" style="width:16px;height:16px;"></i>
-                            </div>
-                            <span class="update-title">Smart Scheduling</span>
-                        </div>
-                    </div>
-
-                    <!-- Center Laptop Device Frame -->
-                    <div class="laptop-wrap">
-                        <div class="laptop-frame">
-                            <div class="laptop-camera"></div>
-                            <div class="laptop-screen">
-                                <video src="Data/Android_dex.mp4" autoplay loop muted playsinline
-                                    class="laptop-img"></video>
-                                <div class="screen-shine"></div>
-                            </div>
-                        </div>
-                        <div class="laptop-base">
-                            <div class="laptop-notch"></div>
-                        </div>
-                        <div class="laptop-shadow"></div>
-                    </div>
-
-                    <!-- Right Column (3 Compact Nodes) -->
-                    <div class="updates-col updates-col-right">
-                        <div class="update-node">
-                            <div class="update-icon">
-                                <i data-lucide="zap" style="width:16px;height:16px;"></i>
-                            </div>
-                            <span class="update-title">Energy Optimization</span>
-                        </div>
-
-                        <div class="update-node">
-                            <div class="update-icon">
-                                <i data-lucide="layers" style="width:16px;height:16px;"></i>
-                            </div>
-                            <span class="update-title">Unified Device Control</span>
-                        </div>
-
-                        <div class="update-node">
-                            <div class="update-icon">
-                                <i data-lucide="layout-grid" style="width:16px;height:16px;"></i>
-                            </div>
-                            <span class="update-title">Minimal Interface</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <div class="hr"></div>
-
-    <!-- ═══════════════════════════════════════
-     DOWNLOAD
-═══════════════════════════════════════ -->
-    <section class="section" id="download">
-        <div class="container">
-            <div class="section-head-center reveal">
-                <span class="section-label">Get It Now</span>
-                <h2 class="section-h2">See Your Air.<br><em>Control Your Comfort.</em></h2>
-                <p class="section-p">All packages ship with pre-compiled binaries and bundled ADB. No extra setup
-                    required.</p>
-                <div style="margin-top:22px;">
-                    <a href="download.html" class="btn btn-solid" style="padding: 10px 22px; font-size: 0.86rem; border-radius: var(--radius-pill); display: inline-flex; align-items: center; gap: 8px;">
-                        <i data-lucide="download" style="width:14px;height:14px;"></i>
-                        <span>Download Hub &amp; OS Setup Guides &rarr;</span>
-                    </a>
-                </div>
-            </div>
-
-            <div class="dl-grid reveal">
-
-                <div class="dl-card">
-                    <div class="dl-icon">
-                        <i data-lucide="monitor" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="dl-name">Windows</h3>
-                    <p class="dl-sub">Windows 10 / 11 · 64-bit</p>
-                    <a href="https://apps.microsoft.com/detail/9PMDXJ9L6T2Z" target="_blank" rel="noopener"
-                        class="btn btn-solid btn-full btn-sm" style="margin-bottom:8px;">
-                        <i data-lucide="shopping-bag" style="width:14px;height:14px;"></i>
-                        Microsoft Store
-                    </a>
-                    <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Windows.zip"
-                        class="btn btn-outline btn-full btn-sm">
-                        <i data-lucide="download" style="width:14px;height:14px;"></i>
-                        Download .zip
-                    </a>
-                </div>
-
-                <div class="dl-card">
-                    <div class="dl-icon">
-                        <i data-lucide="apple" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="dl-name">macOS</h3>
-                    <p class="dl-sub">macOS 11+ · Intel &amp; Apple Silicon</p>
-                    <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_macOS.zip"
-                        class="btn btn-solid btn-full btn-sm">
-                        <i data-lucide="download" style="width:14px;height:14px;"></i>
-                        Download .zip
-                    </a>
-                </div>
-
-                <div class="dl-card">
-                    <div class="dl-icon">
-                        <i data-lucide="terminal" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="dl-name">Linux</h3>
-                    <p class="dl-sub">Ubuntu, Fedora, Arch &amp; more</p>
-                    <a href="https://github.com/Shrey113/Android-Dex/releases/latest/download/Android_Dex_Linux_x64.zip"
-                        class="btn btn-solid btn-full btn-sm">
-                        <i data-lucide="download" style="width:14px;height:14px;"></i>
-                        Download .zip
-                    </a>
-                </div>
-
-                <div class="dl-card">
-                    <div class="dl-icon">
-                        <i data-lucide="link-2" style="width:20px;height:20px;"></i>
-                    </div>
-                    <h3 class="dl-name">ADB Manager</h3>
-                    <p class="dl-sub">Main device connection subsystem</p>
-                    <a href="https://github.com/Shrey113/Adb-Device-Manager-2" target="_blank"
-                        class="btn btn-outline btn-full btn-sm">
-                        <i data-lucide="external-link" style="width:14px;height:14px;"></i>
-                        View Project
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <div class="hr"></div>
-
-    <!-- ═══════════════════════════════════════
-     SETUP
-═══════════════════════════════════════ -->
-    <section class="section" id="setup">
-        <div class="container">
-            <div class="section-head-center reveal">
-                <span class="section-label">Quick Start</span>
-                <h2 class="section-h2">Up &amp; Running<br><em>in Minutes</em></h2>
-                <p class="section-p">No complex drivers. No additional installs. ADB is bundled and ready.</p>
-            </div>
-
-            <div class="steps-row reveal">
-                <div class="step-box">
-                    <span class="step-n">STEP 01</span>
-                    <h3 class="step-title">Enable Developer Options</h3>
-                    <p class="step-desc">Open <code>Settings → About Phone</code> on your Android and tap <strong>Build
-                            Number</strong> seven times until Developer Options unlock.</p>
-                </div>
-                <div class="step-box">
-                    <span class="step-n">STEP 02</span>
-                    <h3 class="step-title">Turn On USB Debugging</h3>
-                    <p class="step-desc">Navigate to <code>Settings → Developer Options</code> and toggle <strong>USB
-                            Debugging</strong> or <strong>Wireless Debugging</strong> to ON.</p>
-                </div>
-                <div class="step-box">
-                    <span class="step-n">STEP 03</span>
-                    <h3 class="step-title">Launch Android DEX</h3>
-                    <p class="step-desc">Extract the downloaded zip and run the app. It auto-detects your device and
-                        boots the full desktop experience automatically.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════
-     FOOTER
-═══════════════════════════════════════ -->
-    <footer class="footer">
-        <div class="container footer-inner">
-            <div class="footer-brand">
-                <img src="Data/app_icon.png" alt="Android DEX">
-                <span class="footer-copy">
-                    &copy; 2026 Android DEX &mdash; by <a href="https://github.com/shrey113"
-                        target="_blank">@shrey113</a>
-                </span>
-            </div>
-            <nav class="footer-links">
-                <a href="#overview">Overview</a>
-                <a href="#features">Features</a>
-                <a href="download.html">Downloads</a>
-                <a href="pages/android-dex-setup.html">Which setup do I need?</a>
-                <a href="https://apps.microsoft.com/detail/9PMDXJ9L6T2Z" target="_blank" rel="noopener">Microsoft Store</a>
-                <a href="privacy.html">Privacy</a>
-                <a href="https://github.com/Shrey113/Android-Dex" target="_blank">GitHub</a>
-            </nav>
-        </div>
-
-    </footer>
-
-    <!-- ═══════════════════════════════════════
-     SCRIPTS
-═══════════════════════════════════════ -->
-    <script>
-        /* Init Lucide icons */
-        lucide.createIcons();
-
-        /* Navbar scroll effect */
-        const navEl = document.getElementById('nav');
-        window.addEventListener('scroll', () => {
-            if (navEl) {
-                navEl.style.borderBottomColor =
-                    window.scrollY > 20 ? 'rgba(255,255,255,0.12)' : 'rgba(255,255,255,0.08)';
-            }
-        }, { passive: true });
-
-        /* Mobile menu toggle */
-        const navToggle = document.getElementById('navToggle');
-        const navMobileDrawer = document.getElementById('navMobileDrawer');
-        const menuIcon = document.querySelector('.nav-toggle-icon-menu');
-        const closeIcon = document.querySelector('.nav-toggle-icon-close');
-
-        if (navToggle && navMobileDrawer) {
-            navToggle.addEventListener('click', (e) => {
-                e.stopPropagation();
-                const isOpen = navMobileDrawer.classList.toggle('open');
-                navToggle.classList.toggle('active', isOpen);
-                if (menuIcon && closeIcon) {
-                    menuIcon.style.display = isOpen ? 'none' : 'block';
-                    closeIcon.style.display = isOpen ? 'block' : 'none';
-                }
-            });
-
-            // Close on nav link click
-            document.querySelectorAll('.nav-mobile-link').forEach(link => {
-                link.addEventListener('click', () => {
-                    navMobileDrawer.classList.remove('open');
-                    navToggle.classList.remove('active');
-                    if (menuIcon && closeIcon) {
-                        menuIcon.style.display = 'block';
-                        closeIcon.style.display = 'none';
-                    }
-                });
-            });
-
-            // Close when clicking outside
-            document.addEventListener('click', (e) => {
-                if (navMobileDrawer.classList.contains('open') && !navEl.contains(e.target)) {
-                    navMobileDrawer.classList.remove('open');
-                    navToggle.classList.remove('active');
-                    if (menuIcon && closeIcon) {
-                        menuIcon.style.display = 'block';
-                        closeIcon.style.display = 'none';
-                    }
-                }
-            });
-        }
-
-        /* Scroll reveal */
-        const revEls = document.querySelectorAll('.reveal');
-        const obs = new IntersectionObserver((entries) => {
-            entries.forEach((e, i) => {
-                if (e.isIntersecting) {
-                    setTimeout(() => e.target.classList.add('in'), (i % 4) * 70);
-                    obs.unobserve(e.target);
-                }
-            });
-        }, { threshold: 0.08 });
-        revEls.forEach(el => obs.observe(el));
-    </script>
-
+    <script src="site/pictures.js" defer></script>
+    <script src="site/three.min.js" defer></script>
+    <script src="site/home.js" defer></script>
 </body>
 
 </html>
